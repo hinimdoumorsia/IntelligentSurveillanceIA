@@ -97,6 +97,6 @@ Je suis disponible pour toute **collaboration**, **assistance** ou **maintenance
 Vous pouvez me contacter via mon site web : [https://site-web-nodemailer.vercel.app](https://site-web-nodemailer.vercel.app)
 
 Cordialement,  
-**Hinimdou Morsia Guitdam**
+**Hinimdou Morsia Guitdam & Souleymane Diallo**
 
 
